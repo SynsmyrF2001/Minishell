@@ -1,0 +1,11 @@
+# Build artifacts
+*.o
+*.a
+*.d
+
+# Binaries
+shell/minishell
+threadpool/threadpool
+
+# macOS
+.DS_Store
