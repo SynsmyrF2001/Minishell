@@ -1,5 +1,18 @@
 # Changelog
 
+## [Phase 2] — C++ Thread Pool
+
+### Added
+
+- `ThreadPool` class with per-thread local deques and global fallback queue
+- Work-stealing scheduler: LIFO local pop, FIFO cross-thread steal
+- `std::packaged_task` + `std::future` support for value-returning tasks
+- Graceful shutdown: drains all queued tasks before joining threads
+- `queued_` atomic counter in the sleep predicate so workers wake for local-queue submissions (not only global-queue)
+- Catch2 test suite: 5 cases covering single result, bulk correctness, concurrency, shutdown drain, future values
+- Zero data races under ThreadSanitizer (`make -C threadpool tsan`)
+- Demo program showing concurrent execution and out-of-order task completion
+
 ## [Phase 1] — Unix Shell Core
 
 ### Added
