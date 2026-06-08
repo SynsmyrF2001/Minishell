@@ -1,5 +1,19 @@
 # Changelog
 
+## [Phase 3] — Documentation and Portfolio Presentation
+
+### Added
+
+- Comprehensive README with architecture diagrams, build instructions, usage examples,
+  engineering decisions, and known limitations
+- `shell/docs/SHELL.md`: component map, lexer/parser/executor internals, memory model,
+  test coverage table
+- `threadpool/docs/THREADPOOL.md`: design rationale, worker state machine, synchronization
+  inventory, future mechanics, shutdown sequence, test coverage table
+- `.gitignore` audit: binaries, object files, `.dSYM` bundles, editor files, `catch2`
+  header excluded; `*.log`, `.vscode/`, `.idea/`, `*.swp`, `*~` added
+- Project complete: shell + thread pool fully built, tested, and documented
+
 ## [Phase 2] — C++ Thread Pool
 
 ### Added

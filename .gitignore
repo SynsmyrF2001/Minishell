@@ -1,22 +1,22 @@
 # Build artifacts
-*.o
-*.a
-*.d
-
-# Binaries
+shell/src/*.o
 shell/minishell
-threadpool/threadpool
-
-# Fetched at build time — not committed
-threadpool/include/catch2/
-
-# Compiled binaries
 threadpool/threadpool_demo
 threadpool/test_pool
 threadpool/test_pool_tsan
+
+# Catch2 fetched at build time — not committed
+threadpool/include/catch2/
 
 # macOS debug symbol bundles
 *.dSYM/
 
 # macOS
 .DS_Store
+*.log
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
