@@ -2,6 +2,7 @@
 shell/src/*.o
 shell/minishell
 threadpool/threadpool_demo
+threadpool/benchmark
 threadpool/test_pool
 threadpool/test_pool_tsan
 

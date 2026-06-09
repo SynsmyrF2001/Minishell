@@ -30,6 +30,8 @@ source "$TESTS_DIR/test_builtins.sh"
 source "$TESTS_DIR/test_pipes.sh"
 # shellcheck source=tests/test_redirection.sh
 source "$TESTS_DIR/test_redirection.sh"
+# shellcheck source=tests/test_stress.sh
+source "$TESTS_DIR/test_stress.sh"
 
 echo ""
 echo "Results: $PASS passed, $FAIL failed"
