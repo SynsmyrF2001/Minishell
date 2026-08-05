@@ -9,8 +9,7 @@ built from scratch using only POSIX system calls and the C++17 standard library.
 ![threadpool tests](https://img.shields.io/badge/threadpool_tests-54%2F54-brightgreen)
 ![tsan](https://img.shields.io/badge/ThreadSanitizer-clean-brightgreen)
 
-Portfolio project targeting the Apple Software Engineering Internship (Role 200664785) —
-Core OS / Systems track.
+Portfolio project on the Core OS / Systems track.
 
 ---
 
